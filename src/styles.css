@@ -1,0 +1,62 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: #000;
+}
+
+.visual-panel {
+  position: relative;
+  display: flex;
+  min-height: 100%;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  background:
+    linear-gradient(135deg, rgba(220, 38, 38, 0.42), transparent 42%),
+    linear-gradient(315deg, rgba(63, 63, 70, 0.95), rgba(24, 24, 27, 0.95));
+}
+
+.visual-panel::before,
+.visual-panel::after {
+  content: "";
+  position: absolute;
+  inset: auto;
+  width: 170px;
+  height: 170px;
+  border: 1px solid rgba(248, 113, 113, 0.5);
+  transform: rotate(45deg);
+}
+
+.visual-panel::before {
+  left: -70px;
+  top: -70px;
+}
+
+.visual-panel::after {
+  bottom: -85px;
+  right: -45px;
+}
+
+.agent-mark {
+  display: flex;
+  height: 10rem;
+  width: 100%;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #dc2626;
+  background:
+    repeating-linear-gradient(
+      -45deg,
+      rgba(220, 38, 38, 0.16) 0,
+      rgba(220, 38, 38, 0.16) 10px,
+      rgba(24, 24, 27, 0.9) 10px,
+      rgba(24, 24, 27, 0.9) 20px
+    );
+}
